@@ -1,3 +1,7 @@
+> [!NOTE]
+> **Finished, not developed further.** This package keeps working as it is, without new features.
+> For a variant of your own, let your coding agent build it on the [plugin interface](https://www.i18next.com/principles/plugins#writing-your-own-plugin).
+
 # Introduction
 
 [![Actions](https://github.com/i18next/i18next-emoji-postprocessor/workflows/node/badge.svg)](https://github.com/i18next/i18next-emoji-postprocessor/actions?query=workflow%3Anode)
